@@ -91,7 +91,7 @@ class MainActivity : Activity() {
             "7", "8", "9", "×",
             "4", "5", "6", "−",
             "1", "2", "3", "+",
-            "(", "0", ".", "="
+            "00", "0", ".", "="
         )
         keys.forEach { key ->
             val button = Button(this).apply {
